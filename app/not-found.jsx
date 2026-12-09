@@ -1,4 +1,3 @@
 export default function NotFound() {
-  return <main className="container not-found"><div className="eyebrow">404 / PAGE NOT FOUND</div><h1>Let’s find<br /><em>the right page.</em></h1><p>This address may have changed. Your next stop is the portfolio.</p><a className="button button-primary" href="/">Back to the portfolio ↗</a></main>;
+  return <main className="wrap section"><p className="eyebrow">Page unavailable</p><h1>Page not found.</h1><p className="intro">Portfolio projects and contact details are available on the homepage.</p><a className="button primary" href="/">Open the portfolio</a></main>;
 }
-

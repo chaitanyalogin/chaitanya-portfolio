@@ -1,0 +1,16 @@
+// Import the device-stage outcomes query result as Quality Checks.
+// Each row contains one device at one stage on one production date.
+// In Power BI, create each measure separately. Format the last measure as a percentage.
+
+Tested Checks = COUNTROWS('Quality Checks')
+
+First Pass Checks =
+    CALCULATE([Tested Checks], KEEPFILTERS('Quality Checks'[outcome] = "First pass"))
+
+Recovered Checks =
+    CALCULATE([Tested Checks], KEEPFILTERS('Quality Checks'[outcome] = "Recovered"))
+
+Unresolved Checks =
+    CALCULATE([Tested Checks], KEEPFILTERS('Quality Checks'[outcome] = "Unresolved"))
+
+First Pass Yield = DIVIDE([First Pass Checks], [Tested Checks])

@@ -10,7 +10,7 @@ export function resolvePublicPath(rootDirectory, pathname, paths = path) {
   return file;
 }
 
-const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.pdf':'application/pdf', '.docx':'application/vnd.openxmlformats-officedocument.wordprocessingml.document', '.txt':'text/plain; charset=utf-8' };
+const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.pdf':'application/pdf', '.docx':'application/vnd.openxmlformats-officedocument.wordprocessingml.document', '.txt':'text/plain; charset=utf-8', '.csv':'text/csv; charset=utf-8', '.sql':'text/plain; charset=utf-8', '.dax':'text/plain; charset=utf-8' };
 
 export function createStaticHandler(rootDirectory) {
   const root = path.resolve(rootDirectory);

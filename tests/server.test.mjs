@@ -54,5 +54,5 @@ test('Encoded traversal is forbidden and absent files return the custom 404', as
   assert.equal((await request('/..%2f..%2fprivate.txt')).status,403);
   const missing=await request('/does-not-exist');
   assert.equal(missing.status,404);
-  assert.ok(missing.body.toString().includes('PAGE NOT FOUND'));
+  assert.ok(missing.body.toString().toLowerCase().includes('page not found'));
 });

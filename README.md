@@ -1,60 +1,50 @@
-# Chaitanya Kulkarni — AML & KYC portfolio
+# Chaitanya Kulkarni | Reporting & Data Analytics
 
-Live: https://chaitanya-portfolio-a2f.pages.dev/
+[Live portfolio](https://chaitanya-portfolio-a2f.pages.dev/)
 
-An entry-level career portfolio for a commerce graduate moving into AML, KYC and financial crime operations. TraceCase is the featured independent learning project. Its two fictional investigations illustrate why similar transaction metrics can warrant different questions when the supporting evidence changes.
+The site presents production, inventory and finance reporting experience alongside software projects. Its featured project, Production Quality Monitor, uses a reproducible synthetic dataset instead of employer data. The example was built with AI assistance.
 
-## Develop and verify
+## Production Quality Monitor
 
-Node.js 22 or newer is required.
+The generator produces 3,103 attempt records from 28 fictional production days. A device can reach Stage 2 after completing Stage 1. A single dashboard check is a device, stage and production date. Production dates are already assigned in the source data.
+
+| Metric | Definition |
+| --- | --- |
+| Tested checks | Count of device, stage and date combinations. With both stages selected, a device can contribute one check to each stage. |
+| First pass yield | Checks passing on attempt one divided by tested checks. |
+| Recovered | Checks failing on attempt one whose latest attempt passes. |
+| Unresolved | Checks whose latest attempt fails. Failure reasons come from the latest attempt. |
+
+Try the last seven days, Line B, Stage 1 to find the simulated power rail issue. Select the reason to inspect the affected checks. CSV export includes every matching failure across pages.
+
+The dashboard uses the JavaScript rollup in `lib/quality.js`. The independently executable SQLite query produces the same rows and the test suite compares them. The downloadable DAX file defines measures for importing the SQL output into Power BI. It can be used to recreate the visual report in Power BI Desktop. The portfolio demo runs in the browser.
+
+To reproduce the SQLite result:
+
+```sh
+sqlite3 quality.db
+```
+
+```text
+.mode csv
+.import public/quality/test-attempts.csv test_attempts
+.headers on
+.once quality-checks.csv
+.read public/quality/device-stage-outcomes.sql
+```
+
+## Development and hosting
+
+Use Node.js 22 or newer.
 
 ```sh
 npm ci
 npm run dev
-```
-
-Open http://localhost:5173. The development wrapper also accepts `--host` and `--port` for managed previews. Stop the development server before building, because both use Next's default build directory.
-
-```sh
 npm run build
 npm run check
 npm run preview
 ```
 
-`npm run build` exports Next.js to `out/`, adds hashes for its inline bootstrap scripts to the exported CSP, and regenerates root `index.html` and `styles.css` from the same prerendered page. The root entry runs a native module controller without React hydration. Both deployment paths contain the same content and case comparison.
+The GitHub integration deploys the main branch to the existing Cloudflare Pages URL. The Next export is written to `out/`. The tracked root static entry is generated from the same content for hosts that serve the repository directly. Run the build before committing changes so both forms stay aligned.
 
-`npm run preview:file` produces a self-contained HTML preview in `dist/`. External project links still need an internet connection. Resume and social assets are included locally.
-
-## Content and interactions
-
-- TraceCase live demo, source and evidence-review workflow come first.
-- The case excerpt supports mouse, touch and standard keyboard tab navigation.
-- The background retains actual software and reporting roles; it does not relabel them as professional AML experience.
-- The current AML/KYC resume is linked from the hero and background sections.
-- A static, explicitly AI-assisted case walkthrough remains readable while the Streamlit demo wakes up. It is a project explanation, not a candidate-completed assessment.
-- Email links, copy-email feedback and a WhatsApp draft form provide direct contact paths. The visitor reviews and sends the draft themselves. The site stores no messages and loads no analytics or embedded third-party players.
-- The initial case, background and ordinary links remain readable without JavaScript.
-- Responsive layouts, a skip link, visible keyboard focus, labelled form fields and reduced-motion support are included.
-
-## Main files
-
-| File | Purpose |
-| --- | --- |
-| `app/page.jsx` | Prerendered content and accessible markup |
-| `app/globals.css` | Shared responsive styling |
-| `app/layout.jsx` | Search and social metadata |
-| `lib/portfolio-data.js` | Case excerpts and project URLs |
-| `app.js` | Case comparison, navigation and contact controller |
-| `app/Enhancements.jsx` | Next.js client entry |
-| `bootstrap.js` | Portable HTML client entry |
-| `public/assets/`, `assets/` | Matching production and portable public assets |
-| `scripts/finalize-export.mjs` | Export validation, CSP hashes and root entry generation |
-| `scripts/dev.mjs` | Development CLI flag adapter |
-
-The earlier GPU implementation remains in source history-compatible modules but is not loaded by this design.
-
-## Hosting
-
-The existing Cloudflare Pages GitHub integration deploys `main` automatically. Recommended build settings: `npm run build`, output `out`, repository root, `NODE_VERSION=24`. The root portable entry also works with the existing raw static hosting configuration. There are no hosting credentials in this repository.
-
-`PORTFOLIO_SITE_URL` can override the production canonical URL for Next metadata. The default is the verified Cloudflare site. Native public assets and a strict script policy avoid third-party runtime dependencies.
+`npm run preview:file` generates a portable HTML copy with the sample data and interactive dashboard. Project links to other sites require an internet connection.
