@@ -49,11 +49,11 @@ export default function PortfolioPage() {
       <section className="hero" id="home">
         <div className="wrap hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Reporting &amp; data analytics</p>
-            <h1>Reports teams<br className="desktop-break" /> can <em>trust.</em></h1>
-            <p className="intro">I’m Chaitanya, a Bengaluru based analyst with experience in production, inventory and finance reporting. I work with <strong>Power BI, SQL and Excel</strong>.</p>
+            <p className="eyebrow">MCA student · IoT integration interest</p>
+            <h1>Backend software<br className="desktop-break" /> &amp; <em>device data</em></h1>
+            <p className="intro">I’m Chaitanya. I’ve validated REST APIs during a software internship and built dashboards for production device testing. I work with <strong>JavaScript, Python, SQL and Power BI</strong>.</p>
             <div className="actions"><a className="button primary" href="#project">See my work</a><a className="button secondary" href="#contact">Get in touch</a></div>
-            <p className="location"><span aria-hidden="true" /> Open to reporting and MIS roles in Bengaluru</p>
+            <p className="location"><span aria-hidden="true" /> Interested in IoT backend integration and device monitoring</p>
           </div>
           <HeroReport />
         </div>
@@ -62,8 +62,8 @@ export default function PortfolioPage() {
       <section className="project section" id="project" aria-labelledby="project-heading">
         <div className="wrap">
           <div className="section-heading project-heading">
-            <div><p className="eyebrow">Analytics case study</p><h2 id="project-heading">Production<br className="desktop-break" /> Quality Monitor</h2></div>
-            <p>When the same device is tested again, counting every attempt distorts yield. This demo tracks one outcome per device, stage and production date, then surfaces the failures that still need attention.</p>
+            <div><p className="eyebrow">Device test data case study</p><h2 id="project-heading">Production<br className="desktop-break" /> Quality Monitor</h2></div>
+            <p>This demo uses simulated production test records to track first pass yield, retest recoveries and unresolved failures. Filter by line and test stage, then drill down to the affected device records.</p>
           </div>
           <section className="dashboard" id="dashboard" aria-labelledby="dashboard-title">
             <header className="dashboard-header">
@@ -108,11 +108,11 @@ export default function PortfolioPage() {
 
       <section className="section experience" id="experience" aria-labelledby="experience-heading">
         <div className="wrap experience-grid">
-          <div><p className="eyebrow">Experience</p><h2 id="experience-heading">From source<br /> to report.</h2><p>B.Com graduate and online MCA student. My background combines business reporting, data validation and software development.</p></div>
+          <div><p className="eyebrow">Experience</p><h2 id="experience-heading">Software and<br /> production data</h2><p>I’m pursuing an MCA in Full Stack Development at JAIN (Deemed-to-be University) after completing a B.Com.</p></div>
           <div className="roles">
-            <article><div className="role-meta">iTriangle Infotech <span>Jun to Jul 2025</span></div><h3>Junior Software Engineer</h3><p>Built Power BI dashboards for test outcomes, sales, purchasing and stock. Used MySQL and DAX for production reporting and reconciled quarterly finance figures against source records.</p></article>
-            <article><div className="role-meta">AI Variant <span>Nov 2023 to May 2024</span></div><h3>Data Analyst Intern</h3><p>Cleaned data in Excel, queried MySQL, and built Power BI and Tableau visualisations to communicate findings.</p></article>
-            <article><div className="role-meta">HAEGL Technologies <span>Sep 2025 to Jul 2026</span></div><h3>Software Engineer Intern</h3><p>Developed web portal features, validated API responses, and investigated integration issues.</p></article>
+            <article><div className="role-meta">iTriangle Infotech <span>2025</span></div><h3>Production device test reporting</h3><p>Built a Power BI dashboard for two stages of end of line device testing. Used MySQL and DAX to track pass and fail counts and retest recoveries, with drilldowns to device records and failure reasons.</p></article>
+            <article><div className="role-meta">HAEGL Technologies <span>2025 to 2026</span></div><h3>Software Engineer Intern</h3><p>Worked on web portal features, validated REST API responses in Postman, and investigated data issues during integration.</p></article>
+            <article><div className="role-meta">AI Variant</div><h3>Data internship</h3><p>Cleaned datasets, queried data with SQL, and visualised trends for analysis.</p></article>
           </div>
         </div>
       </section>
@@ -121,14 +121,14 @@ export default function PortfolioPage() {
         <div className="wrap">
           <div className="section-heading"><div><p className="eyebrow">Selected projects</p><h2 id="software-title">Software work</h2></div></div>
           <div className="other-projects">
-            <article id="entitlementci"><div className="project-symbol symbol-indigo" aria-hidden="true">EC</div><h3>EntitlementCI</h3><p>Compares intended subscription access with observed application decisions and tracks mismatches.</p><small>React, TypeScript, PostgreSQL</small><div className="actions compact"><Link href="https://entitlementci-review.vercel.app/">Live demo</Link><Link href="https://github.com/chaitanyalogin/entitlementci">Source</Link></div></article>
+            <article id="entitlementci"><div className="project-symbol symbol-indigo" aria-hidden="true">EC</div><h3>EntitlementCI</h3><p>A full stack project with REST APIs, an event processing worker, and a dashboard that records mismatches between expected and observed access.</p><small>Node.js, Fastify, TypeScript, PostgreSQL, Redis, React</small><div className="actions compact"><Link href="https://entitlementci-review.vercel.app/">Live demo</Link><Link href="https://github.com/chaitanyalogin/entitlementci">Source</Link></div></article>
             <article id="tracecase"><div className="project-symbol symbol-teal" aria-hidden="true">TC</div><h3>TraceCase</h3><p>An investigation workbench for comparing fictional financial cases and documenting the evidence behind a decision.</p><small>Python, Streamlit, synthetic data</small><div className="actions compact"><a href="/tracecase-case-review.html">Case walkthrough</a><Link href="https://github.com/chaitanyalogin/tracecase-aml-workbench">Source</Link></div></article>
           </div>
         </div>
       </section>
 
       <section className="contact" id="contact" aria-labelledby="contact-title">
-        <div className="wrap contact-inner"><div><p className="eyebrow">Contact</p><h2 id="contact-title">Let’s talk reporting.</h2><p>Available for reporting, MIS and operations analytics roles in Bengaluru.</p></div><div className="actions"><a className="button contact-primary" href={links.email}>Email me</a><Link className="button contact-secondary" href={links.linkedin}>LinkedIn</Link></div></div>
+        <div className="wrap contact-inner"><div><p className="eyebrow">Contact</p><h2 id="contact-title">Let’s talk about your project.</h2><p>Open to backend development, IoT integration and operations analytics roles.</p></div><div className="actions"><a className="button contact-primary" href={links.email}>Email me</a><Link className="button contact-secondary" href={links.linkedin}>LinkedIn</Link></div></div>
       </section>
     </main>
     <footer className="site-footer"><div className="wrap footer-inner"><span>Chaitanya Kulkarni · Bengaluru, India</span><div><Link href={links.github}>GitHub</Link><Link href={links.linkedin}>LinkedIn</Link><a href="#home">Back to top</a></div></div></footer>

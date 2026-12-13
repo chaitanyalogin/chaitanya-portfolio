@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Chaitanya Kulkarni’s reporting and data analytics portfolio",
+  "description": "Chaitanya Kulkarni’s backend and device test analytics portfolio",
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/quality-assets.mjs && next build && node scripts/finalize-export.mjs",
