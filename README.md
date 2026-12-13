@@ -1,8 +1,8 @@
-# Chaitanya Kulkarni | Reporting & Data Analytics
+# Chaitanya Kulkarni | Backend Development & Device Data
 
 [Live portfolio](https://chaitanya-portfolio-a2f.pages.dev/)
 
-The site presents production, inventory and finance reporting experience alongside software projects. Its featured project, Production Quality Monitor, uses a reproducible synthetic dataset instead of employer data. The example was built with AI assistance.
+The site presents software integration and production device test reporting experience. Its featured project, Production Quality Monitor, uses a reproducible synthetic dataset. The example was built with AI assistance.
 
 ## Production Quality Monitor
 
