@@ -112,7 +112,7 @@ export default function PortfolioPage() {
           <div className="roles">
             <article><div className="role-meta">iTriangle Infotech <span>2025</span></div><h3>Production device test reporting</h3><p>Built a Power BI dashboard for two stages of end of line device testing. Used MySQL and DAX to track pass and fail counts and retest recoveries, with drilldowns to device records and failure reasons.</p></article>
             <article><div className="role-meta">HAEGL Technologies <span>2025 to 2026</span></div><h3>Software Engineer Intern</h3><p>Worked on web portal features, validated REST API responses in Postman, and investigated data issues during integration.</p></article>
-            <article><div className="role-meta">AI Variant <span>Nov 2023 to May 2024</span></div><h3>Data Analyst Intern</h3><p>Cleaned data in Excel, queried MySQL, and built Power BI and Tableau visualisations to communicate findings.</p></article>
+            <article><div className="role-meta">AI Variant</div><h3>Data internship</h3><p>Cleaned datasets, queried data with SQL, and visualised trends for analysis.</p></article>
           </div>
         </div>
       </section>
